@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<p class="back"><a href="{{ '/' | relative_url }}">← {{ site.title | escape }}</a></p>
+
+<article>
+  <h1>{{ page.title | escape }}</h1>
+  <p class="lede"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time></p>
+
+  <div class="entry">
+    {{ content }}
+  </div>
+</article>
+
+<nav class="pager">
+  {% if page.previous %}<a class="older" href="{{ page.previous.url | relative_url }}">← {{ page.previous.title | escape }}</a>{% endif %}
+  {% if page.next %}<a class="newer" href="{{ page.next.url | relative_url }}">{{ page.next.title | escape }} →</a>{% endif %}
+</nav>

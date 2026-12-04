@@ -1,0 +1,22 @@
+title: Will Rodenbusch
+description: Journal, research notes and side projects by Will Rodenbusch.
+author: Will Rodenbusch
+url: https://willrodenbusch.com
+baseurl: ""
+timezone: America/Chicago
+
+permalink: /journal/:year/:month/:day/:title/
+
+markdown: kramdown
+plugins:
+  - jekyll-feed
+
+feed:
+  path: /feed.xml
+
+exclude:
+  - README.md
+  - bin
+  - Gemfile
+  - Gemfile.lock
+  - Dockerfile

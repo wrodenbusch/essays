@@ -1,0 +1,37 @@
+#!/usr/bin/env bash
+# Start a new journal entry: bin/new "Title of the entry"
+set -euo pipefail
+
+if [ $# -eq 0 ]; then
+  echo 'usage: bin/new "Title of the entry"' >&2
+  exit 1
+fi
+
+title="$*"
+root="$(cd "$(dirname "$0")/.." && pwd)"
+slug="$(printf '%s' "$title" | tr '[:upper:]' '[:lower:]' | sed -E 's/[^a-z0-9]+/-/g; s/^-+|-+$//g')"
+if [ -z "$slug" ]; then
+  echo "title needs at least one letter or digit" >&2
+  exit 1
+fi
+
+export TZ=America/Chicago
+file="$root/_posts/$(date +%Y-%m-%d)-$slug.md"
+if [ -e "$file" ]; then
+  echo "already exists: $file" >&2
+  exit 1
+fi
+
+cat > "$file" <<EOF
+---
+layout: post
+title: "${title//\"/\\\"}"
+date: $(date +'%Y-%m-%d %H:%M:%S %z')
+---
+
+EOF
+
+echo "$file"
+if [ -n "${EDITOR:-}" ] && [ -t 1 ]; then
+  exec $EDITOR "$file"
+fi

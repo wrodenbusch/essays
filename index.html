@@ -1,0 +1,25 @@
+---
+layout: default
+---
+<h1>Will Rodenbusch</h1>
+<p class="lede">A journal, research notes and side projects.</p>
+
+<h2>Journal</h2>
+<ul>
+  {% for post in site.posts %}
+  <li>
+    <a class="project" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+    <span class="note">{{ post.date | date: "%B %-d, %Y" }}</span>
+  </li>
+  {% else %}
+  <li><span class="note">Nothing here yet.</span></li>
+  {% endfor %}
+</ul>
+
+<h2>Side projects</h2>
+<ul>
+  <li>
+    <a class="project" href="https://github.com/wovenflow/wovenflow">wovenflow</a>
+    <span class="note">If anybody is interested in my personal workflow for building software with AI agents, this is it.</span>
+  </li>
+</ul>
