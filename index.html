@@ -2,9 +2,9 @@
 layout: default
 ---
 <h1>Hello, I am Will Rodenbusch.</h1>
-<p class="lede">Singularity related human authored essays and AI assited side projects.</p>
+<p class="lede">Human authored thoughts about the singularity.</p>
 
-<h2>Journal</h2>
+<h2>Essays</h2>
 <ul>
   {% for post in site.posts %}
   <li>
@@ -16,14 +16,3 @@ layout: default
   {% endfor %}
 </ul>
 
-<h2>Side projects</h2>
-<ul>
-  <li>
-    <a class="project" href="https://github.com/wrodenbusch/depth-perception">Depth Perception for Transformers</a>
-    <span class="note">Telling language models how deeply each token is nested, not just where it sits in the sequence. <a href="{{ '/depth/depth-perception.pdf' | relative_url }}">Read the paper.</a></span>
-  </li>
-  <li>
-    <a class="project" href="https://github.com/wovenflow/wovenflow">wovenflow</a>
-    <span class="note">If anybody is interested in my personal workflow for building software with AI agents, this is it.</span>
-  </li>
-</ul>
