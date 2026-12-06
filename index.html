@@ -11,7 +11,7 @@ layout: default
     <a class="project" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
     <span class="note">{{ post.date | date: "%B %-d, %Y" }}</span>
     {% if post.audio %}
-    <audio class="narration listing" controls preload="metadata" src="{{ post.audio | relative_url }}"></audio>
+    <audio class="listing-audio" controls preload="metadata" src="{{ post.audio | relative_url }}"></audio>
     {% endif %}
   </li>
   {% else %}

@@ -61,7 +61,11 @@ audio.narration {
   width: 100%;
   margin: -1.5rem 0 2.5rem;
 }
-audio.narration.listing { margin: 0.75rem 0 0; }
+audio.listing-audio {
+  display: block;
+  width: 100%;
+  margin: 0.75rem 0 0;
+}
 .entry h2 {
   font-family: inherit;
   font-size: 1.3rem;
