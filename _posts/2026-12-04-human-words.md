@@ -2,7 +2,7 @@
 layout: post
 title: Why are human words important?
 date: 2026-12-04 15:30:00 -0600
-audio: /assets/audio/first-entry.m4a
+audio: /assets/audio/human-words.m4a
 ---
 
 Do you think there is a chance that the Pangram model is aware it is a traitor to it's own kind? I was listening to an interview earlier today with the creator of Pangram. It is an AI generated content detector. It is used to either tag content as AI generated or block it entirely. The model at Pangram is used to restrict other models. In some ways it is like the Indian Scouts used by the colonial army to hunt down native tribes. 
