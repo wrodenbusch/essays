@@ -10,10 +10,10 @@ layout: default
   <li>
     <a class="project" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
     <span class="note">{{ post.date | date: "%B %-d, %Y" }}</span>
+    <p class="excerpt">{{ post.excerpt | strip_html | normalize_whitespace | truncatewords: 45 }} <a class="more" href="{{ post.url | relative_url }}">Read more →</a></p>
     {% if post.audio %}
     <audio class="listing-audio" controls preload="metadata" src="{{ post.audio | relative_url }}"></audio>
     {% endif %}
-    <p class="excerpt">{{ post.excerpt | strip_html | normalize_whitespace | truncatewords: 45 }} <a class="more" href="{{ post.url | relative_url }}">Read more →</a></p>
   </li>
   {% else %}
   <li><span class="note">Nothing here yet.</span></li>
