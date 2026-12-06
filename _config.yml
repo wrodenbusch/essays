@@ -16,6 +16,8 @@ feed:
 
 exclude:
   - README.md
+  - "*.wav"
+  - "New Recording*"
   - bin
   - Gemfile
   - Gemfile.lock
